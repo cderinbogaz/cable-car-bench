@@ -1,0 +1,7 @@
+model,purpose,first,last,frames,gpu,usd_per_gpu_hour,reported_seconds_per_frame,cap_usd,cost_usd
+astra,check,229,229,1,RTX 4090,1.335,4.75,1,0.058853
+glm,check,229,229,1,RTX 4090,1.335,10.96,1,0.026446
+astra,production,190,228,39,L40S,1.635,3.68,1,0.079510
+astra,production,230,306,77,RTX 4090,1.335,4.67,1,0.204557
+glm,production,15,228,214,RTX 4090,1.335,5.52,2.5,0.532731
+glm,production,230,306,77,RTX 4090,1.335,5.39,1.5,0.254746

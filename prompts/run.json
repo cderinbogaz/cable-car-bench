@@ -1,0 +1,9 @@
+{
+  "harness_continuations": [
+    "Continue if you have next steps, or stop and ask for clarification if you are unsure how to proceed."
+  ],
+  "prompt_sha256": "7e12e59741837e57533bc86ffe87b60ee9722f486f3a51300a757a268c5e93a2",
+  "left": "gpt-6.3-astra",
+  "effort": "medium",
+  "right": "accounts/fireworks/models/glm-5p3"
+}
