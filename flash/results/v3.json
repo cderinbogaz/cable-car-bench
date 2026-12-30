@@ -1,0 +1,56 @@
+{
+  "model": "tuned",
+  "blender": "5.3.1",
+  "devices": [
+    "Apple M4 (GPU - 10 cores)"
+  ],
+  "original_deviations": {
+    "use_compositing": [
+      true,
+      false
+    ]
+  },
+  "frames": [
+    1,
+    307
+  ],
+  "physical_sky": true,
+  "libraries": 0,
+  "images": [],
+  "objects": 241,
+  "settings": {
+    "engine": "CYCLES",
+    "resolution_x": 1280,
+    "resolution_y": 720,
+    "resolution_percentage": 100,
+    "pixel_aspect_x": 1.0,
+    "pixel_aspect_y": 1.0,
+    "fps": 30,
+    "fps_base": 1.0,
+    "use_motion_blur": true,
+    "motion_blur_shutter": 0.5,
+    "use_border": false,
+    "use_compositing": false,
+    "use_sequencer": false,
+    "film_transparent": false,
+    "device": "GPU",
+    "samples": 256,
+    "use_adaptive_sampling": true,
+    "adaptive_threshold": 0.01,
+    "adaptive_min_samples": 16,
+    "use_denoising": true,
+    "denoiser": "OPENIMAGEDENOISE",
+    "max_bounces": 12,
+    "time_limit": 0.0,
+    "view_transform": "AgX",
+    "look": "AgX - Medium High Contrast",
+    "exposure": 0.0,
+    "gamma": 1.0
+  },
+  "camera_position_direction_fov_tram_max_error": [
+    0.0,
+    6.081358131950851e-07,
+    3.846080474545488e-06,
+    7.62939453125e-06
+  ]
+}

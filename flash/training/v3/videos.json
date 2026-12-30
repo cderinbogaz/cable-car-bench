@@ -1,0 +1,51 @@
+{
+  "Kestrel 07 - Flyby.mp4": {
+    "project": "ship",
+    "width": 1280,
+    "height": 800,
+    "duration": "7.500000",
+    "nb_frames": "180"
+  },
+  "Hidden Raven - Flight.mp4": {
+    "project": "ship",
+    "width": 1280,
+    "height": 800,
+    "duration": "7.500000",
+    "nb_frames": "180"
+  },
+  "Runner-Hut-By-Tonight.mp4": {
+    "project": "moon",
+    "width": 1080,
+    "height": 1920,
+    "duration": "26.000000",
+    "nb_frames": "780"
+  },
+  "Runner-Hut-Ignition.mp4": {
+    "project": "ignition",
+    "width": 1080,
+    "height": 1920,
+    "duration": "26.000000",
+    "nb_frames": "780"
+  },
+  "Night-Watch.mp4": {
+    "project": "night",
+    "width": 1080,
+    "height": 1920,
+    "duration": "30.000000",
+    "nb_frames": "900"
+  },
+  "Duck-Shift.mp4": {
+    "project": "duck",
+    "width": 1080,
+    "height": 1920,
+    "duration": "30.000000",
+    "nb_frames": "900"
+  },
+  "astra.mp4": {
+    "project": "cable",
+    "width": 1280,
+    "height": 720,
+    "duration": "10.233008",
+    "nb_frames": "307"
+  }
+}

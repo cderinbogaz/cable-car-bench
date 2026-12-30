@@ -1,0 +1,24 @@
+{
+  "checkpoint": "glm-starter-sl-sf-blender-pilot3",
+  "state_at_verification": "READY",
+  "training_cost": "$0 (free tier)",
+  "steps": 12,
+  "training_loss_by_step": [
+    1.9123,
+    1.1345,
+    1.848,
+    1.5467,
+    1.5834,
+    1.5026,
+    1.3224,
+    1.3632,
+    1.2094,
+    1.5408,
+    1.1232,
+    1.4779
+  ],
+  "examples": 24,
+  "supervised_tokens": 78088,
+  "dataset_sha256": "b6ea524b9b47c1379a25367e122a20ec504ec864823e2bcc20a00dfd2af16bc9",
+  "render_evaluation": "See ../../results/runs.json and the cable car replay in the release."
+}

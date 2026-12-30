@@ -3,7 +3,7 @@ from mathutils import Vector
 from pathlib import Path
 args=sys.argv[sys.argv.index('--')+1:]
 side=args[0]; dest=Path.cwd()/'output'/side
-assert side in ("astra", "glm")
+assert side in ("astra", "glm", "vanilla", "v2", "v3")
 dest.mkdir(parents=True, exist_ok=True)
 s=b.context.scene;r=s.render;c=s.cycles
 prefs=b.context.preferences.addons['cycles'].preferences

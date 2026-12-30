@@ -10,3 +10,9 @@ output/
 __pycache__/
 .venv/
 frames/
+!flash/training/evaluation.jsonl
+!flash/training/v1.jsonl
+!flash/training/v2.jsonl
+!flash/training/v3/astra.jsonl
+!flash/training/v3/cable.jsonl
+flash/training/cookbook/

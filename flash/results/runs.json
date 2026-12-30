@@ -1,0 +1,66 @@
+{
+  "effort": "xhigh",
+  "prompt_sha256": "7e12e59741837e57533bc86ffe87b60ee9722f486f3a51300a757a268c5e93a2",
+  "runs": [
+    {
+      "side": "vanilla",
+      "requests": 101,
+      "responses": 99,
+      "reasoning": 59547,
+      "first63": 48777,
+      "tools": {
+        "todowrite": 2,
+        "bash": 30,
+        "write": 6,
+        "edit": 42,
+        "read": 18
+      },
+      "scene": true,
+      "end": "step_finish",
+      "estimate": 0.3385
+    },
+    {
+      "side": "v1",
+      "requests": 150,
+      "responses": 149,
+      "reasoning": 167,
+      "first63": 0,
+      "tools": {
+        "bash": 79,
+        "write": 48,
+        "edit": 21,
+        "invalid": 1,
+        "read": 2
+      },
+      "scene": false,
+      "end": "error",
+      "estimate": 0.3011
+    },
+    {
+      "side": "v2",
+      "requests": 113,
+      "responses": 112,
+      "reasoning": 83292,
+      "first63": 70104,
+      "tools": {
+        "bash": 32,
+        "write": 9,
+        "grep": 13,
+        "read": 32,
+        "edit": 27,
+        "todowrite": 1
+      },
+      "scene": true,
+      "end": "step_finish",
+      "estimate": 0.3407
+    },
+    {
+      "side": "v3",
+      "requests": 150,
+      "reasoning": 121585,
+      "scene": true,
+      "end": "benchmark request cap",
+      "estimate": 0.5118
+    }
+  ]
+}

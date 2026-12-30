@@ -1,5 +1,15 @@
 # Cable Car Bench
 
+## Fine-tuning GLM-5.3 Flash on Blender code
+
+We trained three LoRA adapters on Fireworks and replayed the cable-car prompt. The latest run used 24 examples from six Astra projects. The prompt and Astra’s solution were in the training set, so this measures reproduction on a familiar task.
+
+[**Watch the four-way comparison**](https://github.com/cderinbogaz/cable-car-bench/releases/download/flash-v3/All.mp4) · [Training method and results](flash/README.md) · [Dataset](flash/training/v3/astra.jsonl) · [All seven films and editable scenes](https://github.com/cderinbogaz/cable-car-bench/releases/tag/flash-v3)
+
+[![Astra, vanilla Flash, pilot 2 and pilot 3 at frame 229](flash/media/frame-229.jpg)](flash/media/comparison.mp4)
+
+## Original benchmark with full GLM-5.3
+
 Can two coding agents build a convincing San Francisco street from one text prompt? We asked **GPT-6.3 Astra Medium in Codex** and **GLM-5.3 in OpenCode** to write Blender Python from scratch. Each built its own buildings, trees, vehicles, materials and lighting. We fixed the camera and tram paths so you can compare the same view at every frame.
 
 [**Watch the side-by-side video**](https://github.com/cderinbogaz/cable-car-bench/raw/refs/heads/main/media/comparison.mp4) · [Astra](media/astra.mp4) · [GLM](media/glm.mp4) · [Exact prompt](prompts/cable-car.txt) · [RunnerHut walkthrough](RUNNERHUT.md)

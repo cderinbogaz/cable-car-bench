@@ -1,0 +1,318 @@
+[
+  {
+    "project": "ship",
+    "files": [
+      "kit.py"
+    ],
+    "dependencies": [],
+    "target": "python",
+    "code_sha256": "bf08febbeef298c87a0fdfb0b29269881aadd72d68d2be7908ff2bbb72dc7aee",
+    "mode": "source",
+    "tokens": 2231,
+    "weighted": 2127
+  },
+  {
+    "project": "ship",
+    "files": [
+      "look.py"
+    ],
+    "dependencies": [
+      "kit"
+    ],
+    "target": "python",
+    "code_sha256": "d0fd2c82866b102339125b0c91c5cd415fee17460e4572ff6d07ec0a09eb33ae",
+    "mode": "source",
+    "tokens": 3325,
+    "weighted": 1080
+  },
+  {
+    "project": "ship",
+    "files": [
+      "ship.py"
+    ],
+    "dependencies": [
+      "kit",
+      "look"
+    ],
+    "target": "python",
+    "code_sha256": "eebcbf827655291acff7aa115a2366187333fc8a3a4aaafbab0bc33bc47dd13c",
+    "mode": "source",
+    "tokens": 6866,
+    "weighted": 3521
+  },
+  {
+    "project": "ship",
+    "files": [
+      "detail.py"
+    ],
+    "dependencies": [
+      "ship"
+    ],
+    "target": "bash",
+    "code_sha256": "ca34409b7534e48e48dc6d64e4218e441d50d911874132beee6df475b5169820",
+    "mode": "source",
+    "tokens": 6094,
+    "weighted": 2445
+  },
+  {
+    "project": "ship",
+    "files": [
+      "flight.py"
+    ],
+    "dependencies": [
+      "ship"
+    ],
+    "target": "python",
+    "code_sha256": "974505b9b8b2b2481236952868954170d816cdf8a61d08af8be922fc023c243b",
+    "mode": "source",
+    "tokens": 5974,
+    "weighted": 2325
+  },
+  {
+    "project": "ship",
+    "files": [
+      "swept.py"
+    ],
+    "dependencies": [
+      "kit"
+    ],
+    "target": "python",
+    "code_sha256": "7354242543d2d2e67f6aafc04bb9bf4eeeee7f8d03e6a13ce4149db47ebe6506",
+    "mode": "source",
+    "tokens": 4174,
+    "weighted": 1916
+  },
+  {
+    "project": "moon",
+    "files": [
+      "common.py",
+      "agent.py"
+    ],
+    "dependencies": [],
+    "target": "python",
+    "code_sha256": "199cc20def353951abc8ce733b613287e7c75a57399973c60dfd46a305013b72",
+    "mode": "inlined",
+    "tokens": 3387,
+    "weighted": 3303
+  },
+  {
+    "project": "moon",
+    "files": [
+      "landing.py"
+    ],
+    "dependencies": [
+      "common"
+    ],
+    "target": "python",
+    "code_sha256": "0b432c085937d4c514af5c90024c64cef04c9595181ce04c3b83a373aab9077e",
+    "mode": "source",
+    "tokens": 4319,
+    "weighted": 2551
+  },
+  {
+    "project": "ignition",
+    "files": [
+      "studio.py",
+      "sparky.py"
+    ],
+    "dependencies": [],
+    "target": "python",
+    "code_sha256": "cdcbae7fd8e71c99925655d30c1f9621ab2dc276921a258791879e85fc048d70",
+    "mode": "inlined",
+    "tokens": 5999,
+    "weighted": 5921
+  },
+  {
+    "project": "ignition",
+    "files": [
+      "act1.py"
+    ],
+    "dependencies": [
+      "studio",
+      "sparky"
+    ],
+    "target": "python",
+    "code_sha256": "eb194a635f3f72fc31b5f599e4ccd2a8aaebbf59b6c3e735f3742130c086b3ae",
+    "mode": "source",
+    "tokens": 10671,
+    "weighted": 4646
+  },
+  {
+    "project": "ignition",
+    "files": [
+      "flight.py"
+    ],
+    "dependencies": [
+      "studio",
+      "sparky"
+    ],
+    "target": "bash",
+    "code_sha256": "c02b95326f4b160678c7f2e1a44df05b9b44c6a1da4de61e3c9b2ad982a4538e",
+    "mode": "source",
+    "tokens": 7668,
+    "weighted": 1643
+  },
+  {
+    "project": "ignition",
+    "files": [
+      "finale.py"
+    ],
+    "dependencies": [
+      "studio",
+      "sparky"
+    ],
+    "target": "python",
+    "code_sha256": "6d40e1c795ea17bff44ac0294290fe938c3c64d12fccd46e90b524fbb5322c39",
+    "mode": "source",
+    "tokens": 10452,
+    "weighted": 4423
+  },
+  {
+    "project": "night",
+    "files": [
+      "port.py"
+    ],
+    "dependencies": [
+      "rig"
+    ],
+    "target": "python",
+    "code_sha256": "bbe12a5a3239d00ce5ed5f61c4e31f469e6ac7bee5b962d6d01a657b88c9d281",
+    "mode": "source",
+    "tokens": 6859,
+    "weighted": 4154
+  },
+  {
+    "project": "night",
+    "files": [
+      "rescue.py"
+    ],
+    "dependencies": [
+      "port"
+    ],
+    "target": "python",
+    "code_sha256": "23a797718f6d7059cb612eddc0b7c39238edca08d400f69ab531b9c9e02cefb7",
+    "mode": "source",
+    "tokens": 10053,
+    "weighted": 5821
+  },
+  {
+    "project": "night",
+    "files": [
+      "airframe.py"
+    ],
+    "dependencies": [
+      "port"
+    ],
+    "target": "bash",
+    "code_sha256": "8490c62d7c9dacac1c335666372d472a6a3089b8f90d5d9a5b1d02d4bdb2fe73",
+    "mode": "source",
+    "tokens": 7747,
+    "weighted": 3501
+  },
+  {
+    "project": "night",
+    "files": [
+      "distress.py"
+    ],
+    "dependencies": [
+      "port",
+      "rescue"
+    ],
+    "target": "python",
+    "code_sha256": "1ce6aea0c5a3a29cd8617d5f5c2839ad2cfc1d29b3c1a08b531916137d491d42",
+    "mode": "source",
+    "tokens": 11512,
+    "weighted": 1446
+  },
+  {
+    "project": "night",
+    "files": [
+      "clearance.py"
+    ],
+    "dependencies": [
+      "port",
+      "airframe"
+    ],
+    "target": "python",
+    "code_sha256": "4da7b6fa6c66616cfb33dd075fff2e828635ad6c8b4997224113467d9cb73670",
+    "mode": "source",
+    "tokens": 9755,
+    "weighted": 2036
+  },
+  {
+    "project": "night",
+    "files": [
+      "extraction.py"
+    ],
+    "dependencies": [
+      "port",
+      "rescue",
+      "airframe"
+    ],
+    "target": "python",
+    "code_sha256": "a9266d5c4822bb856de8ed7bdad7ee94167c1e7240bc1bf5abf1092860576f1f",
+    "mode": "source",
+    "tokens": 16051,
+    "weighted": 2512
+  },
+  {
+    "project": "night",
+    "files": [
+      "workstation.py"
+    ],
+    "dependencies": [
+      "port"
+    ],
+    "target": "bash",
+    "code_sha256": "7c72e4c5adf33d395cc45607d721e9733d86f8ad6598c0993a4b57207221da34",
+    "mode": "source",
+    "tokens": 7010,
+    "weighted": 2765
+  },
+  {
+    "project": "duck",
+    "files": [
+      "harbor.py"
+    ],
+    "dependencies": [
+      "rig"
+    ],
+    "target": "python",
+    "code_sha256": "65c8cce76db9386f69f665644c7e068412bbdb0ece58085cb4ec6aa47c1bf438",
+    "mode": "source",
+    "tokens": 9652,
+    "weighted": 6937
+  },
+  {
+    "project": "cable",
+    "v2_row": 1,
+    "target": "python",
+    "code_sha256": "dc27b52fc7e78239d36981ce861ce86572a75767f92880408c046f6f3bd09ad2",
+    "tokens": 12403,
+    "weighted": 11676
+  },
+  {
+    "project": "cable",
+    "v2_row": 12,
+    "target": "python",
+    "code_sha256": "1d1bc6cf954b3b737c7799e48525c561f9b29da33ca77051f1fa13bbdfd86fa6",
+    "tokens": 1076,
+    "weighted": 319
+  },
+  {
+    "project": "cable",
+    "v2_row": 13,
+    "target": "python",
+    "code_sha256": "89ba0ec2a82cf79d106dcfeb76f59913cf9f3918383fd273c337688a7f87bbb4",
+    "tokens": 1226,
+    "weighted": 472
+  },
+  {
+    "project": "cable",
+    "v2_row": 20,
+    "target": "bash",
+    "code_sha256": "5861f0fcf04780bd9b08d0d5139776af8e69479fdae31700fad33c5431789e59",
+    "tokens": 1292,
+    "weighted": 548
+  }
+]
